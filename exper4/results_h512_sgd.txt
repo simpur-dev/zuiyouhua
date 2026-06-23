@@ -1,0 +1,89 @@
+[config] epochs=20 batch=64 lr=0.005 hidden=512 optimizer=sgd train_subset=-1 data_dir=data
+loaded 60000 training samples
+loaded 2000 test samples (eval subset)
+optimizer: SGD
+  ep 1  batch 50/938  avg_loss=2.34927  ep 1  batch 100/938  avg_loss=2.74347  ep 1  batch 150/938  avg_loss=1.70374  ep 1  batch 200/938  avg_loss=5.29539  ep 1  batch 250/938  avg_loss=2.66575  ep 1  batch 300/938  avg_loss=4.63527  ep 1  batch 350/938  avg_loss=2.12513  ep 1  batch 400/938  avg_loss=1.53649  ep 1  batch 450/938  avg_loss=1.19156  ep 1  batch 500/938  avg_loss=2.44056  ep 1  batch 550/938  avg_loss=3.72  ep 1  batch 600/938  avg_loss=2.6179  ep 1  batch 650/938  avg_loss=1.40797  ep 1  batch 700/938  avg_loss=2.07209  ep 1  batch 750/938  avg_loss=2.07493  ep 1  batch 800/938  avg_loss=3.49951  ep 1  batch 850/938  avg_loss=1.87398  ep 1  batch 900/938  avg_loss=4.05093
+[epoch 1/20] loss=2.35249 train_acc=81.9383%  (58.5077 s)
+[eval on test subset]
+  eval: 1549/2000  acc=77.45%
+  ep 2  batch 50/938  avg_loss=1.52073  ep 2  batch 100/938  avg_loss=1.56469  ep 2  batch 150/938  avg_loss=1.10776  ep 2  batch 200/938  avg_loss=2.06923  ep 2  batch 250/938  avg_loss=0.888086  ep 2  batch 300/938  avg_loss=1.83119  ep 2  batch 350/938  avg_loss=2.34585  ep 2  batch 400/938  avg_loss=2.5123  ep 2  batch 450/938  avg_loss=2.5405  ep 2  batch 500/938  avg_loss=3.25513  ep 2  batch 550/938  avg_loss=2.3753  ep 2  batch 600/938  avg_loss=0.629043  ep 2  batch 650/938  avg_loss=2.65803  ep 2  batch 700/938  avg_loss=2.6593  ep 2  batch 750/938  avg_loss=1.87309  ep 2  batch 800/938  avg_loss=1.74898  ep 2  batch 850/938  avg_loss=2.09568  ep 2  batch 900/938  avg_loss=2.08647
+[epoch 2/20] loss=2.32685 train_acc=85.1017%  (58.7649 s)
+[eval on test subset]
+  eval: 1711/2000  acc=85.55%
+  ep 3  batch 50/938  avg_loss=2.63836  ep 3  batch 100/938  avg_loss=1.83712  ep 3  batch 150/938  avg_loss=1.81932  ep 3  batch 200/938  avg_loss=0.783353  ep 3  batch 250/938  avg_loss=1.64369  ep 3  batch 300/938  avg_loss=2.55336  ep 3  batch 350/938  avg_loss=0.746518  ep 3  batch 400/938  avg_loss=1.53636  ep 3  batch 450/938  avg_loss=1.95583  ep 3  batch 500/938  avg_loss=1.28703  ep 3  batch 550/938  avg_loss=3.91885  ep 3  batch 600/938  avg_loss=1.78925  ep 3  batch 650/938  avg_loss=1.08511  ep 3  batch 700/938  avg_loss=3.81836  ep 3  batch 750/938  avg_loss=1.19137  ep 3  batch 800/938  avg_loss=0.630341  ep 3  batch 850/938  avg_loss=2.69187  ep 3  batch 900/938  avg_loss=1.88753
+[epoch 3/20] loss=1.99111 train_acc=87.4333%  (59.1891 s)
+[eval on test subset]
+  eval: 1722/2000  acc=86.1%
+  ep 4  batch 50/938  avg_loss=1.92046  ep 4  batch 100/938  avg_loss=2.4484  ep 4  batch 150/938  avg_loss=3.14468  ep 4  batch 200/938  avg_loss=1.58205  ep 4  batch 250/938  avg_loss=2.7565  ep 4  batch 300/938  avg_loss=1.78214  ep 4  batch 350/938  avg_loss=0.76817  ep 4  batch 400/938  avg_loss=2.05887  ep 4  batch 450/938  avg_loss=3.00821  ep 4  batch 500/938  avg_loss=1.11242  ep 4  batch 550/938  avg_loss=0.68556  ep 4  batch 600/938  avg_loss=2.26058  ep 4  batch 650/938  avg_loss=1.81786  ep 4  batch 700/938  avg_loss=1.98916  ep 4  batch 750/938  avg_loss=2.9799  ep 4  batch 800/938  avg_loss=1.66825  ep 4  batch 850/938  avg_loss=2.43127  ep 4  batch 900/938  avg_loss=2.71232
+[epoch 4/20] loss=1.89659 train_acc=88.1767%  (59.2387 s)
+[eval on test subset]
+  eval: 1806/2000  acc=90.3%
+  ep 5  batch 50/938  avg_loss=0.974418  ep 5  batch 100/938  avg_loss=2.36809  ep 5  batch 150/938  avg_loss=1.45959  ep 5  batch 200/938  avg_loss=0.793774  ep 5  batch 250/938  avg_loss=1.06475  ep 5  batch 300/938  avg_loss=3.55666  ep 5  batch 350/938  avg_loss=1.52305  ep 5  batch 400/938  avg_loss=2.76333  ep 5  batch 450/938  avg_loss=0.0012885  ep 5  batch 500/938  avg_loss=1.14998  ep 5  batch 550/938  avg_loss=1.80266  ep 5  batch 600/938  avg_loss=1.96149  ep 5  batch 650/938  avg_loss=2.10183  ep 5  batch 700/938  avg_loss=1.76381  ep 5  batch 750/938  avg_loss=1.00074  ep 5  batch 800/938  avg_loss=1.10253  ep 5  batch 850/938  avg_loss=0.735642  ep 5  batch 900/938  avg_loss=1.02004
+[epoch 5/20] loss=1.82413 train_acc=88.615%  (59.1765 s)
+[eval on test subset]
+  eval: 1720/2000  acc=86%
+  ep 6  batch 50/938  avg_loss=2.19712  ep 6  batch 100/938  avg_loss=1.7727  ep 6  batch 150/938  avg_loss=1.22318  ep 6  batch 200/938  avg_loss=1.20892  ep 6  batch 250/938  avg_loss=0.736329  ep 6  batch 300/938  avg_loss=1.84219  ep 6  batch 350/938  avg_loss=2.25404  ep 6  batch 400/938  avg_loss=1.63843  ep 6  batch 450/938  avg_loss=2.4458  ep 6  batch 500/938  avg_loss=3.7145  ep 6  batch 550/938  avg_loss=2.61057  ep 6  batch 600/938  avg_loss=1.12348  ep 6  batch 650/938  avg_loss=1.53083  ep 6  batch 700/938  avg_loss=2.33258  ep 6  batch 750/938  avg_loss=1.03762  ep 6  batch 800/938  avg_loss=2.15602  ep 6  batch 850/938  avg_loss=2.00261  ep 6  batch 900/938  avg_loss=2.87031
+[epoch 6/20] loss=1.77697 train_acc=89.2317%  (59.0355 s)
+[eval on test subset]
+  eval: 1704/2000  acc=85.2%
+  ep 7  batch 50/938  avg_loss=1.6829  ep 7  batch 100/938  avg_loss=4.19637  ep 7  batch 150/938  avg_loss=2.21031  ep 7  batch 200/938  avg_loss=1.60502  ep 7  batch 250/938  avg_loss=1.59317  ep 7  batch 300/938  avg_loss=0.522902  ep 7  batch 350/938  avg_loss=0.985453  ep 7  batch 400/938  avg_loss=1.72054  ep 7  batch 450/938  avg_loss=1.18891  ep 7  batch 500/938  avg_loss=1.99251  ep 7  batch 550/938  avg_loss=2.60809  ep 7  batch 600/938  avg_loss=0.985021  ep 7  batch 650/938  avg_loss=1.03954  ep 7  batch 700/938  avg_loss=0.581688  ep 7  batch 750/938  avg_loss=0.884176  ep 7  batch 800/938  avg_loss=2.34025  ep 7  batch 850/938  avg_loss=3.5704  ep 7  batch 900/938  avg_loss=1.66324
+[epoch 7/20] loss=1.67397 train_acc=89.9933%  (59.3171 s)
+[eval on test subset]
+  eval: 1808/2000  acc=90.4%
+  ep 8  batch 50/938  avg_loss=1.88485  ep 8  batch 100/938  avg_loss=0.906361  ep 8  batch 150/938  avg_loss=0.831876  ep 8  batch 200/938  avg_loss=0.502221  ep 8  batch 250/938  avg_loss=1.27236  ep 8  batch 300/938  avg_loss=1.32177  ep 8  batch 350/938  avg_loss=1.55757  ep 8  batch 400/938  avg_loss=0.842287  ep 8  batch 450/938  avg_loss=1.6916  ep 8  batch 500/938  avg_loss=0.692507  ep 8  batch 550/938  avg_loss=0.227898  ep 8  batch 600/938  avg_loss=0.210646  ep 8  batch 650/938  avg_loss=2.83033  ep 8  batch 700/938  avg_loss=2.88756  ep 8  batch 750/938  avg_loss=0.812588  ep 8  batch 800/938  avg_loss=1.35937  ep 8  batch 850/938  avg_loss=2.01938  ep 8  batch 900/938  avg_loss=0.799435
+[epoch 8/20] loss=1.5213 train_acc=90.7667%  (59.4345 s)
+[eval on test subset]
+  eval: 1553/2000  acc=77.65%
+  ep 9  batch 50/938  avg_loss=0.00349205  ep 9  batch 100/938  avg_loss=1.77376  ep 9  batch 150/938  avg_loss=2.54559  ep 9  batch 200/938  avg_loss=1.88223  ep 9  batch 250/938  avg_loss=1.7386  ep 9  batch 300/938  avg_loss=0.583966  ep 9  batch 350/938  avg_loss=5.09692  ep 9  batch 400/938  avg_loss=2.21907  ep 9  batch 450/938  avg_loss=2.42618  ep 9  batch 500/938  avg_loss=1.30955  ep 9  batch 550/938  avg_loss=1.24541  ep 9  batch 600/938  avg_loss=0.484798  ep 9  batch 650/938  avg_loss=1.47555  ep 9  batch 700/938  avg_loss=0.751635  ep 9  batch 750/938  avg_loss=2.60162  ep 9  batch 800/938  avg_loss=0.372695  ep 9  batch 850/938  avg_loss=2.94033  ep 9  batch 900/938  avg_loss=0.304442
+[epoch 9/20] loss=1.51971 train_acc=90.825%  (59.3483 s)
+[eval on test subset]
+  eval: 1685/2000  acc=84.25%
+  ep 10  batch 50/938  avg_loss=1.55119  ep 10  batch 100/938  avg_loss=1.00446  ep 10  batch 150/938  avg_loss=1.62323  ep 10  batch 200/938  avg_loss=1.77471  ep 10  batch 250/938  avg_loss=1.36088  ep 10  batch 300/938  avg_loss=2.18567  ep 10  batch 350/938  avg_loss=1.57325  ep 10  batch 400/938  avg_loss=2.41604  ep 10  batch 450/938  avg_loss=1.59268  ep 10  batch 500/938  avg_loss=0.18586  ep 10  batch 550/938  avg_loss=1.2983  ep 10  batch 600/938  avg_loss=1.11505  ep 10  batch 650/938  avg_loss=0.961043  ep 10  batch 700/938  avg_loss=1.92095  ep 10  batch 750/938  avg_loss=0.941267  ep 10  batch 800/938  avg_loss=1.29894  ep 10  batch 850/938  avg_loss=0.284155  ep 10  batch 900/938  avg_loss=1.91345
+[epoch 10/20] loss=1.42302 train_acc=91.495%  (59.1629 s)
+[eval on test subset]
+  eval: 1851/2000  acc=92.55%
+  ep 11  batch 50/938  avg_loss=0.784814  ep 11  batch 100/938  avg_loss=1.81116  ep 11  batch 150/938  avg_loss=1.02263  ep 11  batch 200/938  avg_loss=1.64485  ep 11  batch 250/938  avg_loss=0.924561  ep 11  batch 300/938  avg_loss=0.860383  ep 11  batch 350/938  avg_loss=0.0424855  ep 11  batch 400/938  avg_loss=2.18622  ep 11  batch 450/938  avg_loss=0.636881  ep 11  batch 500/938  avg_loss=0.964471  ep 11  batch 550/938  avg_loss=2.62245  ep 11  batch 600/938  avg_loss=1.15501  ep 11  batch 650/938  avg_loss=0.435703  ep 11  batch 700/938  avg_loss=0.769782  ep 11  batch 750/938  avg_loss=2.67714  ep 11  batch 800/938  avg_loss=1.6068  ep 11  batch 850/938  avg_loss=2.8714  ep 11  batch 900/938  avg_loss=2.49466
+[epoch 11/20] loss=1.33716 train_acc=92.0167%  (59.2427 s)
+[eval on test subset]
+  eval: 1808/2000  acc=90.4%
+  ep 12  batch 50/938  avg_loss=1.01993  ep 12  batch 100/938  avg_loss=1.27511  ep 12  batch 150/938  avg_loss=2.34156  ep 12  batch 200/938  avg_loss=1.85922  ep 12  batch 250/938  avg_loss=0.633493  ep 12  batch 300/938  avg_loss=0.835075  ep 12  batch 350/938  avg_loss=0.93007  ep 12  batch 400/938  avg_loss=1.06907  ep 12  batch 450/938  avg_loss=0.899424  ep 12  batch 500/938  avg_loss=1.00784  ep 12  batch 550/938  avg_loss=1.25162  ep 12  batch 600/938  avg_loss=2.0304  ep 12  batch 650/938  avg_loss=1.47858  ep 12  batch 700/938  avg_loss=0.795857  ep 12  batch 750/938  avg_loss=1.53206  ep 12  batch 800/938  avg_loss=1.31354  ep 12  batch 850/938  avg_loss=1.1081  ep 12  batch 900/938  avg_loss=2.95403
+[epoch 12/20] loss=1.39371 train_acc=91.7883%  (59.292 s)
+[eval on test subset]
+  eval: 1838/2000  acc=91.9%
+  ep 13  batch 50/938  avg_loss=0.432306  ep 13  batch 100/938  avg_loss=1.73912  ep 13  batch 150/938  avg_loss=0.348669  ep 13  batch 200/938  avg_loss=1.36089  ep 13  batch 250/938  avg_loss=0.48836  ep 13  batch 300/938  avg_loss=1.4379  ep 13  batch 350/938  avg_loss=1.21764  ep 13  batch 400/938  avg_loss=0.500349  ep 13  batch 450/938  avg_loss=4.9983  ep 13  batch 500/938  avg_loss=0.696303  ep 13  batch 550/938  avg_loss=0.0167073  ep 13  batch 600/938  avg_loss=2.79783  ep 13  batch 650/938  avg_loss=0.951588  ep 13  batch 700/938  avg_loss=1.37189  ep 13  batch 750/938  avg_loss=1.72325  ep 13  batch 800/938  avg_loss=1.94765  ep 13  batch 850/938  avg_loss=0.585558  ep 13  batch 900/938  avg_loss=1.75475
+[epoch 13/20] loss=1.28336 train_acc=92.2933%  (59.3647 s)
+[eval on test subset]
+  eval: 1784/2000  acc=89.2%
+  ep 14  batch 50/938  avg_loss=1.29216  ep 14  batch 100/938  avg_loss=0.902997  ep 14  batch 150/938  avg_loss=2.14488  ep 14  batch 200/938  avg_loss=1.28923  ep 14  batch 250/938  avg_loss=1.28297  ep 14  batch 300/938  avg_loss=1.18476  ep 14  batch 350/938  avg_loss=0.975541  ep 14  batch 400/938  avg_loss=1.16356  ep 14  batch 450/938  avg_loss=0.176767  ep 14  batch 500/938  avg_loss=1.41988  ep 14  batch 550/938  avg_loss=0.570878  ep 14  batch 600/938  avg_loss=0.485534  ep 14  batch 650/938  avg_loss=1.18745  ep 14  batch 700/938  avg_loss=0.532696  ep 14  batch 750/938  avg_loss=0.344768  ep 14  batch 800/938  avg_loss=1.04201  ep 14  batch 850/938  avg_loss=0.6754  ep 14  batch 900/938  avg_loss=0.571423
+[epoch 14/20] loss=1.26944 train_acc=92.3667%  (59.1401 s)
+[eval on test subset]
+  eval: 1850/2000  acc=92.5%
+  ep 15  batch 50/938  avg_loss=1.21562  ep 15  batch 100/938  avg_loss=0.200107  ep 15  batch 150/938  avg_loss=1.25858  ep 15  batch 200/938  avg_loss=1.05017  ep 15  batch 250/938  avg_loss=0.752102  ep 15  batch 300/938  avg_loss=1.6518  ep 15  batch 350/938  avg_loss=1.60291  ep 15  batch 400/938  avg_loss=2.00532  ep 15  batch 450/938  avg_loss=0.894479  ep 15  batch 500/938  avg_loss=1.44774  ep 15  batch 550/938  avg_loss=2.13434  ep 15  batch 600/938  avg_loss=1.75326  ep 15  batch 650/938  avg_loss=1.65313  ep 15  batch 700/938  avg_loss=0.618549  ep 15  batch 750/938  avg_loss=0.850504  ep 15  batch 800/938  avg_loss=1.51847  ep 15  batch 850/938  avg_loss=1.224  ep 15  batch 900/938  avg_loss=1.94597
+[epoch 15/20] loss=1.23914 train_acc=92.725%  (59.0734 s)
+[eval on test subset]
+  eval: 1818/2000  acc=90.9%
+  ep 16  batch 50/938  avg_loss=1.21309  ep 16  batch 100/938  avg_loss=0.0588547  ep 16  batch 150/938  avg_loss=2.80657  ep 16  batch 200/938  avg_loss=0.586025  ep 16  batch 250/938  avg_loss=0.963625  ep 16  batch 300/938  avg_loss=0.129561  ep 16  batch 350/938  avg_loss=0.644764  ep 16  batch 400/938  avg_loss=0.510501  ep 16  batch 450/938  avg_loss=1.43609  ep 16  batch 500/938  avg_loss=0.887537  ep 16  batch 550/938  avg_loss=0.710154  ep 16  batch 600/938  avg_loss=0.728282  ep 16  batch 650/938  avg_loss=0.456823  ep 16  batch 700/938  avg_loss=1.15346  ep 16  batch 750/938  avg_loss=1.03582  ep 16  batch 800/938  avg_loss=1.13451  ep 16  batch 850/938  avg_loss=0.482815  ep 16  batch 900/938  avg_loss=0.440491
+[epoch 16/20] loss=1.16167 train_acc=93.0867%  (59.1197 s)
+[eval on test subset]
+  eval: 1849/2000  acc=92.45%
+  ep 17  batch 50/938  avg_loss=0.521272  ep 17  batch 100/938  avg_loss=0.671805  ep 17  batch 150/938  avg_loss=0.724335  ep 17  batch 200/938  avg_loss=0.519212  ep 17  batch 250/938  avg_loss=0.911804  ep 17  batch 300/938  avg_loss=0.522276  ep 17  batch 350/938  avg_loss=0.63606  ep 17  batch 400/938  avg_loss=0.868732  ep 17  batch 450/938  avg_loss=1.21836  ep 17  batch 500/938  avg_loss=0.726286  ep 17  batch 550/938  avg_loss=1.91716  ep 17  batch 600/938  avg_loss=2.64481  ep 17  batch 650/938  avg_loss=0.844084  ep 17  batch 700/938  avg_loss=0.786947  ep 17  batch 750/938  avg_loss=1.57735  ep 17  batch 800/938  avg_loss=0.867928  ep 17  batch 850/938  avg_loss=1.02412  ep 17  batch 900/938  avg_loss=1.38513
+[epoch 17/20] loss=1.11312 train_acc=93.2417%  (59.1144 s)
+[eval on test subset]
+  eval: 1792/2000  acc=89.6%
+  ep 18  batch 50/938  avg_loss=2.08642  ep 18  batch 100/938  avg_loss=1.14079  ep 18  batch 150/938  avg_loss=1.7032  ep 18  batch 200/938  avg_loss=2.4812  ep 18  batch 250/938  avg_loss=0.743873  ep 18  batch 300/938  avg_loss=0.851619  ep 18  batch 350/938  avg_loss=1.90201  ep 18  batch 400/938  avg_loss=0.678524  ep 18  batch 450/938  avg_loss=0.265645  ep 18  batch 500/938  avg_loss=0.679469  ep 18  batch 550/938  avg_loss=1.7796  ep 18  batch 600/938  avg_loss=0.689622  ep 18  batch 650/938  avg_loss=1.66173  ep 18  batch 700/938  avg_loss=1.55433  ep 18  batch 750/938  avg_loss=2.12151  ep 18  batch 800/938  avg_loss=0.613352  ep 18  batch 850/938  avg_loss=1.2515  ep 18  batch 900/938  avg_loss=0.868057
+[epoch 18/20] loss=1.12483 train_acc=93.29%  (59.1274 s)
+[eval on test subset]
+  eval: 1733/2000  acc=86.65%
+  ep 19  batch 50/938  avg_loss=0.434763  ep 19  batch 100/938  avg_loss=3.092e-07  ep 19  batch 150/938  avg_loss=1.17138  ep 19  batch 200/938  avg_loss=0.965876  ep 19  batch 250/938  avg_loss=4.13511e-07  ep 19  batch 300/938  avg_loss=1.55397  ep 19  batch 350/938  avg_loss=1.18469  ep 19  batch 400/938  avg_loss=2.06508  ep 19  batch 450/938  avg_loss=2.47851  ep 19  batch 500/938  avg_loss=1.24964  ep 19  batch 550/938  avg_loss=0.649308  ep 19  batch 600/938  avg_loss=1.35526  ep 19  batch 650/938  avg_loss=0.432147  ep 19  batch 700/938  avg_loss=0.524455  ep 19  batch 750/938  avg_loss=0.584146  ep 19  batch 800/938  avg_loss=0.865674  ep 19  batch 850/938  avg_loss=0.521429  ep 19  batch 900/938  avg_loss=0.0258707
+[epoch 19/20] loss=1.09418 train_acc=93.4617%  (59.1753 s)
+[eval on test subset]
+  eval: 1861/2000  acc=93.05%
+  ep 20  batch 50/938  avg_loss=0.436147  ep 20  batch 100/938  avg_loss=1.43226  ep 20  batch 150/938  avg_loss=1.2334  ep 20  batch 200/938  avg_loss=0.439628  ep 20  batch 250/938  avg_loss=0.142885  ep 20  batch 300/938  avg_loss=1.60048  ep 20  batch 350/938  avg_loss=1.1319  ep 20  batch 400/938  avg_loss=0.593979  ep 20  batch 450/938  avg_loss=1.08269  ep 20  batch 500/938  avg_loss=1.80813  ep 20  batch 550/938  avg_loss=0.487427  ep 20  batch 600/938  avg_loss=1.04645  ep 20  batch 650/938  avg_loss=0.806471  ep 20  batch 700/938  avg_loss=1.11926  ep 20  batch 750/938  avg_loss=0.597827  ep 20  batch 800/938  avg_loss=0.53026  ep 20  batch 850/938  avg_loss=1.41166  ep 20  batch 900/938  avg_loss=1.81916
+[epoch 20/20] loss=1.05481 train_acc=93.685%  (59.1242 s)
+[eval on test subset]
+  eval: 1774/2000  acc=88.7%
+[total] 1198.88 s
+[model] saved -> model.bin
+
+[final] full test set evaluation
+  eval: 9082/10000  acc=90.82%

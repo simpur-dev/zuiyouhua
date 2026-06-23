@@ -1,0 +1,24 @@
+# Build outputs
+build/
+*.o
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Model checkpoints / large data
+*.pt
+ckasnet/checkpoints/
+ckasnet/data/
+
+# MNIST data
+**/data/*.ubyte
+**/data/*.npy
+
+# PDF / binary docs
+*.pdf
+
+# IDE
+.vscode/
+.idea/
