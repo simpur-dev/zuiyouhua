@@ -1,12 +1,18 @@
 #pragma once
-// 各网络层的抽象接口与具体实现。
+// layers.h - CNN 各层前向传播与反向传播的纯 C++ 实现，不依赖任何外部框架。
 //
-// 所有层遵循统一模式：
-//   forward(input)  -> output   （同时保存反向传播所需的缓存）
-//   backward(grad_output) -> grad_input
-//   params()        -> 可学习参数列表：(权重数据指针, 梯度指针) 对
+// 所有层遵循同一模式：
+//   forward(x)              - 前向传播，同时保存反向所需的中间结果
+//   backward(grad_out)     - 反向传播，返回上游梯度；有权重层同时累积 gW、gb
+//   params()               - 返回可学习参数列表
 //
-// 激活函数（ReLU）和池化层无可学习参数。
+// 包含的层：
+//   Conv2D            2D 卷积（stride=1，padding 可配），有权重 W 和偏置 b
+//   ReLU              激活函数 f(x)=max(0,x)
+//   MaxPool2x2        2x2 最大池化（stride=2）
+//   Flatten           (C,H,W) -> 展平向量
+//   Linear            全连接 y = W·x + b，Xavier 初始化
+//   SoftmaxCrossEntropy  softmax + 交叉熵融合实现（数值稳定）
 
 #include "tensor.h"
 #include <vector>

@@ -3,6 +3,8 @@
 // 存储方式：按通道优先的 row-major 顺序 (C×H×W) 连续存放为单条 float 缓冲。
 
 #include <cstddef>
+#include <cstdint>
+#include <string>
 #include <vector>
 #include <cassert>
 #include <cstring>
@@ -10,23 +12,12 @@
 #include <cmath>
 #include <algorithm>
 #include <iostream>
+#include <fstream>
+#include <chrono>
 
 namespace cnn {
 
-struct Tensor {
-    int C = 0, H = 0, W = 0;
-    std::vector<float> data;
-
-    Tensor() = default;
-    Tensor(int c, int h, int w) : C(c), H(h), W(w), data((std::size_t)c * h * w, 0.f) {}
-    Tensor(int c, int h, int w, float v) : C(c), H(h), W(w), data((std::size_t)c * h * w, v) {}
-
-    std::size_t size() const { return data.size(); }
-
-    float&       at(int c, int h, int w)       { return data[((std::size_t)c * H + h) * W + w]; }
-    const float& at(int c, int h, int w) const { return data[((std::size_t)c * H + h) * W + w]; }
-
-    // 张量结构：(C, H, W) 三元组标记形状，data 按 C×H×W 扁平连续存放。
+// 张量结构：(C, H, W) 三元组标记形状，data 按 C×H×W 扁平连续存放。
 // 索引约定：at(c,h,w) -> data[c*H*W + h*W + w]，其中 W 为宽度方向步长。
 struct Tensor {
     int C = 0, H = 0, W = 0;
